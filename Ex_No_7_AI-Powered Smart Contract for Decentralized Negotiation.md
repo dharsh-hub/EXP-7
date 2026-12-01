@@ -1,9 +1,9 @@
-# Experiment 7: AI-Powered Smart Contract for Decentralized Negotiation
-# Aim:
-# To create a smart contract that integrates AI logic for automated negotiation in decentralized commerce. The contract adjusts price and conditions dynamically based on real-time market trends using an on-chain AI model.
+## Experiment 7: AI-Powered Smart Contract for Decentralized Negotiation
+### Aim:
+To create a smart contract that integrates AI logic for automated negotiation in decentralized commerce. The contract adjusts price and conditions dynamically based on real-time market trends using an on-chain AI model.
 
-# Algorithm:
-## Step 1: AI-Powered Dynamic Pricing
+### Algorithm:
+#### Step 1: AI-Powered Dynamic Pricing
 Seller lists an item with a minimum price and negotiation range.
 
 
@@ -22,19 +22,19 @@ Historical transaction data.
 Time-based price fluctuations.
 
 
-## Step 2: Smart Contract Counteroffer
+#### Step 2: Smart Contract Counteroffer
 The contract automatically generates a counteroffer if the buyer’s price is within the negotiation range.
 
 
 If the buyer accepts, the transaction is executed on-chain.
 
 
-## Step 3: Settlement and Price Learning
+#### Step 3: Settlement and Price Learning
 Every completed transaction updates the price learning algorithm to refine future pricing decisions.
 
 
 
-# Program:
+### Program:
 ```
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
@@ -93,18 +93,18 @@ contract AIPoweredNegotiation {
 }
 ```
 
-# Expected Output:
+### Expected Output:
 Buyers submit offers, and the contract auto-negotiates the price.
-
 
 If the buyer’s offer is fair, the deal is executed.
 
-
 If the offer is too low, the contract suggests a counteroffer.
 
+<img width="1917" height="1086" alt="Screenshot 2026-11-30 144057" src="https://github.com/user-attachments/assets/928cc3f2-9327-4c93-8624-baea91c5b826" />
 
+<img width="1917" height="1090" alt="Screenshot 2026-11-30 144128" src="https://github.com/user-attachments/assets/4bb49cf1-c40e-40b5-9fb8-50e531872b29" />
 
-# High-Level Overview:
+### High-Level Overview:
 First-of-its-kind AI-powered pricing contract.
 
 
@@ -116,6 +116,6 @@ Can be extended to AI oracles for real-time market data.
 
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
-# RESULT:
-
+### RESULT:
+Thus the experiment to create a smart contract that integrates AI logic for automated negotiation in decentralized commerce has been successfully completed and the output is verified.
 
